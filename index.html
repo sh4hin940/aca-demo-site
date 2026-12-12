@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>دموی ACA — دادهٔ ساختگی</title>
+<style>body{font:1rem/1.8 system-ui,sans-serif;margin:2rem auto;padding:0 1rem;max-width:54rem;color:#191c24;background:#f9fafc}section{margin:1rem 0;padding:1rem 1.25rem;border:1px solid #8591a1;border-radius:.7rem;background:white}strong{color:#602600}pre{direction:ltr;text-align:left;overflow:auto;max-height:32rem;padding:1rem;background:#eef0f4}summary{cursor:pointer}</style>
+</head><body><main><h1>داشبورد نمایشی ACA‑10</h1>
+<p><strong>تمام داده‌ها ساختگی‌اند (fictional-fixture).</strong> این صفحه یک گزارش ثابت است، به حساب یا دفتر واقعی وصل نیست و هیچ اقدامی انجام نمی‌دهد.</p>
+<section><h2>صف عملیات محلی</h2><ul><li>در صف: 1</li><li>در حال اجرا: 0</li><li>موفق: 1</li><li>ناموفق: 0</li><li>مسدود: 0</li></ul></section>
+<section><h2>خزانهٔ فرضی</h2><p>ماندهٔ پایان دوره: <bdi>1,250.00 USD</bdi> (ساختگی).</p>
+<p>خروجی شبیه‌سازی توکن در ماندهٔ نقد محاسبه نشده است.</p></section>
+<section><h2>داده‌های در دسترس نیست</h2><p>تعداد کل سرمایه‌گذاران، فرصت‌های تجاری و درخواست‌های تأیید در این گزارش در دسترس نیستند؛ صفر فرض نشده‌اند.</p></section>
+<section><details><summary>جزئیات گزارش ساختگی ACA</summary><pre>{
+  &quot;input_origin&quot;: &quot;fictional-fixture&quot;,
+  &quot;queue&quot;: {
+    &quot;queued&quot;: 1,
+    &quot;running&quot;: 0,
+    &quot;succeeded&quot;: 1,
+    &quot;failed&quot;: 0,
+    &quot;blocked&quot;: 0
+  },
+  &quot;treasury&quot;: {
+    &quot;status&quot;: &quot;treasury-not-verified&quot;,
+    &quot;opening_balance_source&quot;: {
+      &quot;kind&quot;: &quot;operator-reported-unverified&quot;,
+      &quot;ref&quot;: &quot;public-fictional-opening&quot;
+    },
+    &quot;ledger&quot;: {
+      &quot;status&quot;: &quot;report-not-verified&quot;,
+      &quot;record_origin&quot;: &quot;operator-reported-unverified&quot;,
+      &quot;currency&quot;: &quot;USD&quot;,
+      &quot;from&quot;: &quot;2026-02-01&quot;,
+      &quot;through&quot;: &quot;2026-02-28&quot;,
+      &quot;period_days&quot;: 28,
+      &quot;funding_through_end_minor&quot;: {
+        &quot;proposed&quot;: 0,
+        &quot;committed&quot;: 0,
+        &quot;received&quot;: 0
+      },
+      &quot;cash_flow_minor&quot;: {
+        &quot;opening&quot;: 125000,
+        &quot;revenue&quot;: 0,
+        &quot;expense&quot;: 0,
+        &quot;received&quot;: 0,
+        &quot;net_operating&quot;: 0,
+        &quot;net_cash&quot;: 0,
+        &quot;closing&quot;: 125000
+      },
+      &quot;net_operating_burn_30d_minor&quot;: {
+        &quot;numerator&quot;: 0,
+        &quot;denominator&quot;: 1
+      },
+      &quot;runway_days_floor&quot;: null,
+      &quot;runway_reason&quot;: &quot;no-positive-net-operating-burn&quot;
+    },
+    &quot;capital&quot;: {
+      &quot;treatment&quot;: &quot;operator-reported-not-a-receivable-or-cash-forecast&quot;,
+      &quot;unreceived_commitment_minor&quot;: 0,
+      &quot;by_funding_ref&quot;: []
+    },
+    &quot;operating_projection&quot;: null,
+    &quot;token_simulation_not_cash&quot;: {
+      &quot;status&quot;: &quot;simulation-only-not-verified&quot;,
+      &quot;model_version&quot;: 1,
+      &quot;input_origin&quot;: &quot;fictional-fixture&quot;,
+      &quot;supply_units&quot;: 1000,
+      &quot;horizon_months&quot;: 6,
+      &quot;months&quot;: [
+        {
+          &quot;month&quot;: 0,
+          &quot;newly_unlocked_by_allocation&quot;: {
+            &quot;community&quot;: 200,
+            &quot;team&quot;: 0
+          },
+          &quot;newly_unlocked_units&quot;: 200,
+          &quot;cumulative_unlocked_units&quot;: 200,
+          &quot;remaining_locked_units&quot;: 800
+        },
+        {
+          &quot;month&quot;: 1,
+          &quot;newly_unlocked_by_allocation&quot;: {
+            &quot;community&quot;: 100,
+            &quot;team&quot;: 0
+          },
+          &quot;newly_unlocked_units&quot;: 100,
+          &quot;cumulative_unlocked_units&quot;: 300,
+          &quot;remaining_locked_units&quot;: 700
+        },
+        {
+          &quot;month&quot;: 2,
+          &quot;newly_unlocked_by_allocation&quot;: {
+            &quot;community&quot;: 100,
+            &quot;team&quot;: 0
+          },
+          &quot;newly_unlocked_units&quot;: 100,
+          &quot;cumulative_unlocked_units&quot;: 400,
+          &quot;remaining_locked_units&quot;: 600
+        },
+        {
+          &quot;month&quot;: 3,
+          &quot;newly_unlocked_by_allocation&quot;: {
+            &quot;community&quot;: 100,
+            &quot;team&quot;: 100
+          },
+          &quot;newly_unlocked_units&quot;: 200,
+          &quot;cumulative_unlocked_units&quot;: 600,
+          &quot;remaining_locked_units&quot;: 400
+        },
+        {
+          &quot;month&quot;: 4,
+          &quot;newly_unlocked_by_allocation&quot;: {
+            &quot;community&quot;: 100,
+            &quot;team&quot;: 100
+          },
+          &quot;newly_unlocked_units&quot;: 200,
+          &quot;cumulative_unlocked_units&quot;: 800,
+          &quot;remaining_locked_units&quot;: 200
+        },
+        {
+          &quot;month&quot;: 5,
+          &quot;newly_unlocked_by_allocation&quot;: {
+            &quot;community&quot;: 0,
+            &quot;team&quot;: 100
+          },
+          &quot;newly_unlocked_units&quot;: 100,
+          &quot;cumulative_unlocked_units&quot;: 900,
+          &quot;remaining_locked_units&quot;: 100
+        },
+        {
+          &quot;month&quot;: 6,
+          &quot;newly_unlocked_by_allocation&quot;: {
+            &quot;community&quot;: 0,
+            &quot;team&quot;: 100
+          },
+          &quot;newly_unlocked_units&quot;: 100,
+          &quot;cumulative_unlocked_units&quot;: 1000,
+          &quot;remaining_locked_units&quot;: 0
+        }
+      ],
+      &quot;cases&quot;: [
+        {
+          &quot;id&quot;: &quot;baseline&quot;,
+          &quot;sell_bps&quot;: 2500,
+          &quot;absorption_capacity_units_per_month&quot;: 70,
+          &quot;peak_backlog_units&quot;: 0,
+          &quot;first_peak_month&quot;: 0,
+          &quot;ending_backlog_units&quot;: 0,
+          &quot;months&quot;: [
+            {
+              &quot;month&quot;: 0,
+              &quot;newly_offered_units&quot;: 50,
+              &quot;absorbed_units&quot;: 50,
+              &quot;unabsorbed_backlog_units&quot;: 0
+            },
+            {
+              &quot;month&quot;: 1,
+              &quot;newly_offered_units&quot;: 25,
+              &quot;absorbed_units&quot;: 25,
+              &quot;unabsorbed_backlog_units&quot;: 0
+            },
+            {
+              &quot;month&quot;: 2,
+              &quot;newly_offered_units&quot;: 25,
+              &quot;absorbed_units&quot;: 25,
+              &quot;unabsorbed_backlog_units&quot;: 0
+            },
+            {
+              &quot;month&quot;: 3,
+              &quot;newly_offered_units&quot;: 50,
+              &quot;absorbed_units&quot;: 50,
+              &quot;unabsorbed_backlog_units&quot;: 0
+            },
+            {
+              &quot;month&quot;: 4,
+              &quot;newly_offered_units&quot;: 50,
+              &quot;absorbed_units&quot;: 50,
+              &quot;unabsorbed_backlog_units&quot;: 0
+            },
+            {
+              &quot;month&quot;: 5,
+              &quot;newly_offered_units&quot;: 25,
+              &quot;absorbed_units&quot;: 25,
+              &quot;unabsorbed_backlog_units&quot;: 0
+            },
+            {
+              &quot;month&quot;: 6,
+              &quot;newly_offered_units&quot;: 25,
+              &quot;absorbed_units&quot;: 25,
+              &quot;unabsorbed_backlog_units&quot;: 0
+            }
+          ]
+        },
+        {
+          &quot;id&quot;: &quot;stress&quot;,
+          &quot;sell_bps&quot;: 6000,
+          &quot;absorption_capacity_units_per_month&quot;: 50,
+          &quot;peak_backlog_units&quot;: 250,
+          &quot;first_peak_month&quot;: 6,
+          &quot;ending_backlog_units&quot;: 250,
+          &quot;months&quot;: [
+            {
+              &quot;month&quot;: 0,
+              &quot;newly_offered_units&quot;: 120,
+              &quot;absorbed_units&quot;: 50,
+              &quot;unabsorbed_backlog_units&quot;: 70
+            },
+            {
+              &quot;month&quot;: 1,
+              &quot;newly_offered_units&quot;: 60,
+              &quot;absorbed_units&quot;: 50,
+              &quot;unabsorbed_backlog_units&quot;: 80
+            },
+            {
+              &quot;month&quot;: 2,
+              &quot;newly_offered_units&quot;: 60,
+              &quot;absorbed_units&quot;: 50,
+              &quot;unabsorbed_backlog_units&quot;: 90
+            },
+            {
+              &quot;month&quot;: 3,
+              &quot;newly_offered_units&quot;: 120,
+              &quot;absorbed_units&quot;: 50,
+              &quot;unabsorbed_backlog_units&quot;: 160
+            },
+            {
+              &quot;month&quot;: 4,
+              &quot;newly_offered_units&quot;: 120,
+              &quot;absorbed_units&quot;: 50,
+              &quot;unabsorbed_backlog_units&quot;: 230
+            },
+            {
+              &quot;month&quot;: 5,
+              &quot;newly_offered_units&quot;: 60,
+              &quot;absorbed_units&quot;: 50,
+              &quot;unabsorbed_backlog_units&quot;: 240
+            },
+            {
+              &quot;month&quot;: 6,
+              &quot;newly_offered_units&quot;: 60,
+              &quot;absorbed_units&quot;: 50,
+              &quot;unabsorbed_backlog_units&quot;: 250
+            }
+          ]
+        }
+      ]
+    }
+  },
+  &quot;not_available&quot;: [
+    &quot;owner-scoped-investor-catalog-total&quot;,
+    &quot;business-opportunities&quot;,
+    &quot;approval-requests&quot;
+  ]
+}</pre></details></section>
+</main></body></html>
